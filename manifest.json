@@ -1,0 +1,15 @@
+{
+  "name": "Assistant Frugal IA",
+  "short_name": "Frugal IA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

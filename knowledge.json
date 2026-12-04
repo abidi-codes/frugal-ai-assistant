@@ -1,0 +1,104 @@
+[
+  {
+    "id": "doc-hassaniya-1",
+    "lang": "hassaniya",
+    "title": "شريب الما والسخانة (حسانية)",
+    "content": "في السخانة والحر، اشرب الما بانتظام وعلى دفعات صغيرة حتى بلا ما تحس بالعطش الشديد، وابقَ في مكان بارد أو ظليل وقلّل من المجهود المباشر تحت الشمس.",
+    "source": "الدليل الصحي والمقتصد - حسانية",
+    "keywords": [
+      "كيفاش",
+      "نشرب",
+      "تشرب",
+      "الما",
+      "ماء",
+      "الحر",
+      "السخانة",
+      "عطش",
+      "شمس"
+    ]
+  },
+  {
+    "id": "doc-hassaniya-2",
+    "lang": "hassaniya",
+    "title": "الخدمة بلا كونيكسيون (حسانية)",
+    "content": "هذا المساعد يخدم بلا كونيكسيون بعد المرة اللولة؛ البيانات والنموذج محفوظين محلياً على جهازك، لذا يقد يعطيك الأجوبة حتى في وضع الطيران.",
+    "source": "دليل المستخدم - حسانية",
+    "keywords": [
+      "بلا كونيكسيون",
+      "انترنت",
+      "انترنيت",
+      "طيران",
+      "محلي",
+      "يخدم",
+      "كيفاش"
+    ]
+  },
+  {
+    "id": "doc-hassaniya-3",
+    "lang": "hassaniya",
+    "title": "الإسعاف والاختناق (حسانية)",
+    "content": "إذا عاد حد يختنق، اتصل فوراً بالإسعاف أو اطلب المساعدة القريبة، ولا تعطيه ما يشرب ولا ياكل وهو في حالة اختناق، وطبّق الإسعافات الأولية الآمنة.",
+    "source": "السلامة والإسعاف - حسانية",
+    "keywords": [
+      "يختنق",
+      "اختناق",
+      "اسعاف",
+      "اشنو ندير",
+      "شنو ندير",
+      "مساعدة"
+    ]
+  },
+  {
+    "id": "doc-1",
+    "lang": "fr",
+    "title": "Présentation de la mission",
+    "content": "Cette plateforme accompagne les citoyens dans l'accès aux services numériques essentiels, même avec une connexion internet faible ou coupée.",
+    "source": "Guide Officiel - Section 1",
+    "keywords": [
+      "mission",
+      "plateforme",
+      "services",
+      "numeriques"
+    ]
+  },
+  {
+    "id": "doc-2",
+    "lang": "fr",
+    "title": "Fonctionnement hors connexion",
+    "content": "Toutes les données et le modèle d'intelligence artificielle sont enregistrés localement sur votre appareil dès la première visite. Vous pouvez activer le mode avion à tout moment.",
+    "source": "Documentation Technique - Mode Offline",
+    "keywords": [
+      "hors connexion",
+      "offline",
+      "mode avion",
+      "local",
+      "internet"
+    ]
+  },
+  {
+    "id": "doc-3",
+    "lang": "ar",
+    "title": "العمل بدون إنترنت",
+    "content": "يعمل هذا المساعد الذكي بالكامل بدون اتصال بالإنترنت بعد التحميل الأول، وهو مصمم للعمل بكفاءة على الهواتف البسيطة والبيئات المحدودة.",
+    "source": "الدليل الرسمي - القسم 2",
+    "keywords": [
+      "بدون انترنت",
+      "محلي",
+      "مقتصد",
+      "سرعة"
+    ]
+  },
+  {
+    "id": "doc-5",
+    "lang": "fr",
+    "title": "Horaires d'accueil",
+    "content": "Le point d'accueil est ouvert du lundi au vendredi de 8h à 16h, même en cas de coupure réseau.",
+    "source": "Note officielle - Sujet National",
+    "keywords": [
+      "horaires",
+      "accueil",
+      "ouverture",
+      "heures"
+    ]
+  }
+]

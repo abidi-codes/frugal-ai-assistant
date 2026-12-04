@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f766e" />
+  <title>Assistant Frugal IA — FST-UN • Nuit de l'Info 2026</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="logo.png" type="image/png" />
+  <style>
+    :root {
+      --bg: #f4f7f6;
+      --card: #ffffff;
+      --text: #14201e;
+      --muted: #5b6b68;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --border: #dce5e3;
+      --user-bg: #0f766e;
+      --user-text: #ffffff;
+      --bot-bg: #eef3f2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .app-container {
+      width: 100%;
+      max-width: 840px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      min-height: 88vh;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      background: #ffffff;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .brand small {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    select {
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+
+    .badge {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge.online {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .badge.offline {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .status-bar {
+      padding: 10px 20px;
+      font-size: 0.88rem;
+      color: var(--primary);
+      background: #f0fdfa;
+      border-bottom: 1px solid #ccfbf1;
+    }
+
+    .chat-box {
+      flex: 1;
+      padding: 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .message {
+      max-width: 82%;
+      padding: 12px 15px;
+      border-radius: 14px;
+      line-height: 1.55;
+      font-size: 0.96rem;
+      white-space: pre-wrap;
+    }
+
+    .message.bot {
+      align-self: flex-start;
+      background: var(--bot-bg);
+      color: var(--text);
+      border-bottom-left-radius: 4px;
+    }
+
+    .message.user {
+      align-self: flex-end;
+      background: var(--user-bg);
+      color: var(--user-text);
+      border-bottom-right-radius: 4px;
+    }
+
+    .meta {
+      margin-top: 6px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .input-area {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 20px;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+    }
+
+    .input-area input {
+      flex: 1;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    .input-area input:focus {
+      border-color: var(--primary);
+    }
+
+    button {
+      padding: 11px 16px;
+      border-radius: 10px;
+      border: none;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+
+    button:hover {
+      background: var(--primary-hover);
+    }
+
+    .icon-btn {
+      padding: 11px 13px;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px 14px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <div class="brand">
+        <img src="./logo.png" alt="Logo Assistant Frugal IA" />
+        <div>
+          <h1 id="appTitle">Assistant Frugal IA</h1>
+          <small id="appSubtitle">FST-UN • Nuit de l'Info 2026</small>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <select id="langSelect" aria-label="Sélection de la langue">
+          <option value="all">Toutes langues / كل اللغات / حسانية</option>
+          <option value="hassaniya">حسانية (Hassaniya)</option>
+          <option value="ar">العربية</option>
+          <option value="fr">Français</option>
+          <option value="en">English</option>
+        </select>
+        <span id="netStatus" class="badge online">🟢</span>
+      </div>
+    </header>
+
+    <div id="engineStatus" class="status-bar">
+      Initialisation du moteur local...
+    </div>
+
+    <main id="chatBox" class="chat-box">
+      <div id="welcomeMsg" class="message bot">Bonjour ! مرحبا ! آهلا وسهلا ! أنا مساعدك الذكي المقتصد — اسألني بالحسانية أو العربية أو الفرنسية حتى بلا كونيكسيون.</div>
+    </main>
+
+    <form id="chatForm" class="input-area">
+      <input
+        id="questionInput"
+        type="text"
+        placeholder="اكتب سؤالك (حسانية / العربية / Français / English)..."
+        autocomplete="off"
+        required
+      />
+      <button type="button" id="voiceBtn" class="icon-btn" title="Dictée vocale">🎤</button>
+      <button type="submit" id="sendBtn">Envoyer</button>
+    </form>
+
+    <footer>
+      <span>Modèle : MiniLM-L6-v2 (Quantifié ~23 Mo)</span>
+      <span id="latencyInfo">Latence : -- ms</span>
+    </footer>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
